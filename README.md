@@ -60,7 +60,7 @@ This runs the `mcp-remote` proxy via `npx` and forwards the local Godot MCP SSE 
 
 ## Security Warning
 
-⚠️ **Localhost Only**: The server binds to `127.0.0.1` by default. This is to prevent unauthorized access from other machines on your network, as the server allows arbitrary code execution. **[...]
+⚠️ **Localhost Only**: The server binds to `127.0.0.1` by default. This is to prevent unauthorized access from other machines on your network, as the server allows arbitrary code execution. **Do not expose this port to the public internet.**
 
 ## Features
 
