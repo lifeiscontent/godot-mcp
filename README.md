@@ -47,6 +47,17 @@ Add the following to your `claude_desktop_config.json`:
 ```
 *Note: Since Claude Desktop currently supports Stdio transport primarily, you may need a proxy script to bridge Stdio to SSE.*
 
+#### Codex CLI
+For the Codex CLI (codex), you can configure the MCP server in your `config.toml` like this:
+
+```toml
+[mcp_servers.godot]
+command = "npx"
+args = ["mcp-remote", "http://127.0.0.1:6400/sse"]
+```
+
+This runs the `mcp-remote` proxy via `npx` and forwards the local Godot MCP SSE endpoint to a StdIO-based client expected by Codex.
+
 ## Security Warning
 
 ⚠️ **Localhost Only**: The server binds to `127.0.0.1` by default. This is to prevent unauthorized access from other machines on your network, as the server allows arbitrary code execution. **Do not expose this port to the public internet.**
